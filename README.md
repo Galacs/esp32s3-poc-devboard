@@ -12,8 +12,10 @@ ESP32-S3 based PoC board made to test step-down power supply design, 24v level s
 
 ## Top preview
 
-<img width="1703" height="936" alt="esp32s3-poc-devboard-top" src="https://github.com/user-attachments/assets/1a94010a-a197-4313-816f-1c6979534f59" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1703" height="936" alt="esp32s3-poc-devboard-render" src="https://github.com/user-attachments/assets/74c43286-00a2-436f-8050-1afba22fc92f" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
