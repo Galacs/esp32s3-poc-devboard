@@ -1,5 +1,7 @@
 # ESP32-S3 POC/Devboard
 
+*Rev 1: 2025-07-06 - 2025-08-15 | Rev 2: 2025-12-10 - 2025-12-10*
+
 ESP32-S3 based PoC board made to test step-down power supply design, 24v level shifter, crystal circuits and RF circuit
 
 ## IC List
